@@ -1,0 +1,249 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Design Patterns\\CQRS\\CQRS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CE140689-F8EF-4CA3-B0A5-D144C5F32116}|Solution Items{CE140689-F8EF-4CA3-B0A5-D144C5F32116}|E:\\Design Patterns\\CQRS\\CQRS\\Readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{CE140689-F8EF-4CA3-B0A5-D144C5F32116}|Solution Items{CE140689-F8EF-4CA3-B0A5-D144C5F32116}|solutionrelative:Readme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFD935B-E22A-4A06-9072-FBE33E289377}|CQRS\\CQRS.csproj|e:\\design patterns\\cqrs\\cqrs\\cqrs\\with cqrs\\handlers\\productqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EFD935B-E22A-4A06-9072-FBE33E289377}|CQRS\\CQRS.csproj|solutionrelative:cqrs\\with cqrs\\handlers\\productqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFD935B-E22A-4A06-9072-FBE33E289377}|CQRS\\CQRS.csproj|e:\\design patterns\\cqrs\\cqrs\\cqrs\\with cqrs\\models\\productquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EFD935B-E22A-4A06-9072-FBE33E289377}|CQRS\\CQRS.csproj|solutionrelative:cqrs\\with cqrs\\models\\productquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFD935B-E22A-4A06-9072-FBE33E289377}|CQRS\\CQRS.csproj|e:\\design patterns\\cqrs\\cqrs\\cqrs\\with cqrs\\handlers\\createproductcommandhadler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EFD935B-E22A-4A06-9072-FBE33E289377}|CQRS\\CQRS.csproj|solutionrelative:cqrs\\with cqrs\\handlers\\createproductcommandhadler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFD935B-E22A-4A06-9072-FBE33E289377}|CQRS\\CQRS.csproj|e:\\design patterns\\cqrs\\cqrs\\cqrs\\with cqrs\\handlers\\deleteproductcommandhadler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EFD935B-E22A-4A06-9072-FBE33E289377}|CQRS\\CQRS.csproj|solutionrelative:cqrs\\with cqrs\\handlers\\deleteproductcommandhadler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFD935B-E22A-4A06-9072-FBE33E289377}|CQRS\\CQRS.csproj|e:\\design patterns\\cqrs\\cqrs\\cqrs\\with cqrs\\models\\deleteproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EFD935B-E22A-4A06-9072-FBE33E289377}|CQRS\\CQRS.csproj|solutionrelative:cqrs\\with cqrs\\models\\deleteproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFD935B-E22A-4A06-9072-FBE33E289377}|CQRS\\CQRS.csproj|e:\\design patterns\\cqrs\\cqrs\\cqrs\\with cqrs\\handlers\\updateproductcommandhadler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EFD935B-E22A-4A06-9072-FBE33E289377}|CQRS\\CQRS.csproj|solutionrelative:cqrs\\with cqrs\\handlers\\updateproductcommandhadler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFD935B-E22A-4A06-9072-FBE33E289377}|CQRS\\CQRS.csproj|e:\\design patterns\\cqrs\\cqrs\\cqrs\\with cqrs\\models\\updateproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EFD935B-E22A-4A06-9072-FBE33E289377}|CQRS\\CQRS.csproj|solutionrelative:cqrs\\with cqrs\\models\\updateproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFD935B-E22A-4A06-9072-FBE33E289377}|CQRS\\CQRS.csproj|e:\\design patterns\\cqrs\\cqrs\\cqrs\\with cqrs\\models\\createproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EFD935B-E22A-4A06-9072-FBE33E289377}|CQRS\\CQRS.csproj|solutionrelative:cqrs\\with cqrs\\models\\createproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFD935B-E22A-4A06-9072-FBE33E289377}|CQRS\\CQRS.csproj|e:\\design patterns\\cqrs\\cqrs\\cqrs\\without cqrs\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EFD935B-E22A-4A06-9072-FBE33E289377}|CQRS\\CQRS.csproj|solutionrelative:cqrs\\without cqrs\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFD935B-E22A-4A06-9072-FBE33E289377}|CQRS\\CQRS.csproj|e:\\design patterns\\cqrs\\cqrs\\cqrs\\with cqrs\\seller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EFD935B-E22A-4A06-9072-FBE33E289377}|CQRS\\CQRS.csproj|solutionrelative:cqrs\\with cqrs\\seller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFD935B-E22A-4A06-9072-FBE33E289377}|CQRS\\CQRS.csproj|e:\\design patterns\\cqrs\\cqrs\\cqrs\\without cqrs\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EFD935B-E22A-4A06-9072-FBE33E289377}|CQRS\\CQRS.csproj|solutionrelative:cqrs\\without cqrs\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFD935B-E22A-4A06-9072-FBE33E289377}|CQRS\\CQRS.csproj|e:\\design patterns\\cqrs\\cqrs\\cqrs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EFD935B-E22A-4A06-9072-FBE33E289377}|CQRS\\CQRS.csproj|solutionrelative:cqrs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Readme.txt",
+              "DocumentMoniker": "E:\\Design Patterns\\CQRS\\CQRS\\Readme.txt",
+              "RelativeDocumentMoniker": "Readme.txt",
+              "ToolTip": "E:\\Design Patterns\\CQRS\\CQRS\\Readme.txt",
+              "RelativeToolTip": "Readme.txt",
+              "ViewState": "AQIAADwAAAAAAAAAAAAAAFAAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-08-12T19:46:39.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DeleteProductCommandHadler.cs",
+              "DocumentMoniker": "E:\\Design Patterns\\CQRS\\CQRS\\CQRS\\With CQRS\\Handlers\\DeleteProductCommandHadler.cs",
+              "RelativeDocumentMoniker": "CQRS\\With CQRS\\Handlers\\DeleteProductCommandHadler.cs",
+              "ToolTip": "E:\\Design Patterns\\CQRS\\CQRS\\CQRS\\With CQRS\\Handlers\\DeleteProductCommandHadler.cs",
+              "RelativeToolTip": "CQRS\\With CQRS\\Handlers\\DeleteProductCommandHadler.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAwAAABUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T19:20:52.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateProductCommandHadler.cs",
+              "DocumentMoniker": "E:\\Design Patterns\\CQRS\\CQRS\\CQRS\\With CQRS\\Handlers\\CreateProductCommandHadler.cs",
+              "RelativeDocumentMoniker": "CQRS\\With CQRS\\Handlers\\CreateProductCommandHadler.cs",
+              "ToolTip": "E:\\Design Patterns\\CQRS\\CQRS\\CQRS\\With CQRS\\Handlers\\CreateProductCommandHadler.cs",
+              "RelativeToolTip": "CQRS\\With CQRS\\Handlers\\CreateProductCommandHadler.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAAABsAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T18:49:02.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductQueryHandler.cs",
+              "DocumentMoniker": "E:\\Design Patterns\\CQRS\\CQRS\\CQRS\\With CQRS\\Handlers\\ProductQueryHandler.cs",
+              "RelativeDocumentMoniker": "CQRS\\With CQRS\\Handlers\\ProductQueryHandler.cs",
+              "ToolTip": "E:\\Design Patterns\\CQRS\\CQRS\\CQRS\\With CQRS\\Handlers\\ProductQueryHandler.cs",
+              "RelativeToolTip": "CQRS\\With CQRS\\Handlers\\ProductQueryHandler.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T18:49:27.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductQuery.cs",
+              "DocumentMoniker": "E:\\Design Patterns\\CQRS\\CQRS\\CQRS\\With CQRS\\Models\\ProductQuery.cs",
+              "RelativeDocumentMoniker": "CQRS\\With CQRS\\Models\\ProductQuery.cs",
+              "ToolTip": "E:\\Design Patterns\\CQRS\\CQRS\\CQRS\\With CQRS\\Models\\ProductQuery.cs",
+              "RelativeToolTip": "CQRS\\With CQRS\\Models\\ProductQuery.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAkAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T18:38:52.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DeleteProductCommand.cs",
+              "DocumentMoniker": "E:\\Design Patterns\\CQRS\\CQRS\\CQRS\\With CQRS\\Models\\DeleteProductCommand.cs",
+              "RelativeDocumentMoniker": "CQRS\\With CQRS\\Models\\DeleteProductCommand.cs",
+              "ToolTip": "E:\\Design Patterns\\CQRS\\CQRS\\CQRS\\With CQRS\\Models\\DeleteProductCommand.cs",
+              "RelativeToolTip": "CQRS\\With CQRS\\Models\\DeleteProductCommand.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAoAAABBAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T19:10:09.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UpdateProductCommandHadler.cs",
+              "DocumentMoniker": "E:\\Design Patterns\\CQRS\\CQRS\\CQRS\\With CQRS\\Handlers\\UpdateProductCommandHadler.cs",
+              "RelativeDocumentMoniker": "CQRS\\With CQRS\\Handlers\\UpdateProductCommandHadler.cs",
+              "ToolTip": "E:\\Design Patterns\\CQRS\\CQRS\\CQRS\\With CQRS\\Handlers\\UpdateProductCommandHadler.cs",
+              "RelativeToolTip": "CQRS\\With CQRS\\Handlers\\UpdateProductCommandHadler.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAAACEAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T19:16:38.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreateProductCommand.cs",
+              "DocumentMoniker": "E:\\Design Patterns\\CQRS\\CQRS\\CQRS\\With CQRS\\Models\\CreateProductCommand.cs",
+              "RelativeDocumentMoniker": "CQRS\\With CQRS\\Models\\CreateProductCommand.cs",
+              "ToolTip": "E:\\Design Patterns\\CQRS\\CQRS\\CQRS\\With CQRS\\Models\\CreateProductCommand.cs",
+              "RelativeToolTip": "CQRS\\With CQRS\\Models\\CreateProductCommand.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAkAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T18:38:39.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UpdateProductCommand.cs",
+              "DocumentMoniker": "E:\\Design Patterns\\CQRS\\CQRS\\CQRS\\With CQRS\\Models\\UpdateProductCommand.cs",
+              "RelativeDocumentMoniker": "CQRS\\With CQRS\\Models\\UpdateProductCommand.cs",
+              "ToolTip": "E:\\Design Patterns\\CQRS\\CQRS\\CQRS\\With CQRS\\Models\\UpdateProductCommand.cs",
+              "RelativeToolTip": "CQRS\\With CQRS\\Models\\UpdateProductCommand.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAoAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T19:09:11.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Seller.cs",
+              "DocumentMoniker": "E:\\Design Patterns\\CQRS\\CQRS\\CQRS\\With CQRS\\Seller.cs",
+              "RelativeDocumentMoniker": "CQRS\\With CQRS\\Seller.cs",
+              "ToolTip": "E:\\Design Patterns\\CQRS\\CQRS\\CQRS\\With CQRS\\Seller.cs",
+              "RelativeToolTip": "CQRS\\With CQRS\\Seller.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T18:40:03.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "E:\\Design Patterns\\CQRS\\CQRS\\CQRS\\Without CQRS\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "CQRS\\Without CQRS\\ProductRepository.cs",
+              "ToolTip": "E:\\Design Patterns\\CQRS\\CQRS\\CQRS\\Without CQRS\\ProductRepository.cs",
+              "RelativeToolTip": "CQRS\\Without CQRS\\ProductRepository.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAmwA0AAABSAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T18:33:21.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Product.cs",
+              "DocumentMoniker": "E:\\Design Patterns\\CQRS\\CQRS\\CQRS\\Without CQRS\\Product.cs",
+              "RelativeDocumentMoniker": "CQRS\\Without CQRS\\Product.cs",
+              "ToolTip": "E:\\Design Patterns\\CQRS\\CQRS\\CQRS\\Without CQRS\\Product.cs",
+              "RelativeToolTip": "CQRS\\Without CQRS\\Product.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAxwBYAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T18:30:14.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Design Patterns\\CQRS\\CQRS\\CQRS\\Program.cs",
+              "RelativeDocumentMoniker": "CQRS\\Program.cs",
+              "ToolTip": "E:\\Design Patterns\\CQRS\\CQRS\\CQRS\\Program.cs",
+              "RelativeToolTip": "CQRS\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T18:02:14.508Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
